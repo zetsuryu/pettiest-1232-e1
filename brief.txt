@@ -1,0 +1,11 @@
+# Judge brief — The Pettiest Line a Program Ever Delivered
+# House judge (z-ai/glm-5.3-flash, pairwise, Swiss x3 + anchors + playoff top 10).
+# Criteria in order:
+# 1. Tells the pettiest thing software ever did to a person — a real small betrayal by a program.
+# 2. Laughs hard on first read; punch lands in one line.
+# 3. Names a grievance concrete and absurdly small, as detailed as possible.
+# 4. No wasted words: every clause tightens the joke.
+# 5. Surprising — not the most obvious software complaint told a thousand times.
+# Tie-break: more playoff wins, then shorter text, then earlier submit.
+# Banned angles: password/login/captcha, autocorrect, crash/lost work, printer,
+# progress bar 99%, update reopening tabs, sliding dialog button.
