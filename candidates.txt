@@ -1,0 +1,13 @@
+# Candidates — The Pettiest Line a Program Ever Delivered (entry #1)
+# Each: 1 concrete detail + 1 twist. Banned themes avoided:
+# password/login/captcha, autocorrect, crash/lost work, printer,
+# progress bar 99%, update reopening tabs, sliding dialog button.
+
+1. [cloud sync] My cloud drive synced my deletions so faithfully it deleted the file from my laptop, my phone, and my will to live.
+2. [calendar] My calendar reminded me about my dentist appointment three days after the dentist had already given my slot away.
+3. [clipboard] I copied my boarding pass, opened the airline app, and my clipboard helpfully pasted the Wi-Fi password from 2019 instead.
+4. [volume] I muted my laptop for one meeting, unmuted it for one call, and it has screamed every notification at full volume since.
+5. [cursor] My text cursor vanished mid-sentence, reappeared three paragraphs up, and typed the rest of my email into the subject line.
+6. [smart bulb] My smart bulb turns itself off at 9 p.m. sharp every night, because apparently I have a bedtime now and it decided.
+7. [music shuffle] I skipped one song 47 times; my shuffle took that as a request and has played it first every morning since.
+8. [storage] My phone freed up space by deleting the only photo of my grandmother's birthday, then congratulated itself with a notification.
